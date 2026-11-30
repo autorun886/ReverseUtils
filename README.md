@@ -54,4 +54,4 @@
 | --- | --- | --- |
 | ASC | [MG1937/ASC](https://github.com/MG1937/ASC) | 面向 Agent 和移动研究人员的轻量 Android 反编译工具。 |
 | unidbg 修改版 | [LunFengChen/unidbg](https://github.com/LunFengChen/unidbg) | 基于 unidbg 增加实用功能的修改版，侧重 trace 加速及减少部分环境补全工作。 |
-| xdec | [zhuzhu-Top/xdec](https://github.com/zhuzhu-Top/xdec) | 以库为核心的可编程反编译与去虚拟化框架，将 AArch64 机器码或自定义 VM 字节码转换为 SSA 中间表示，支持 OLLVM 控制流还原、MBA 化简及 C / Objective-C 输出，并提供 Python 绑定和 MCP 服务。 |
+| ida-mulit-mcp |                                                             |                                                              |
